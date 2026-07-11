@@ -16,12 +16,7 @@ export default function About() {
       <div className="grid gap-10 md:grid-cols-3">
         <div className="md:col-span-2">
           <p className="leading-relaxed text-muted">
-            I&apos;m a Computer Science student at Addis Ababa University
-            (GPA 3.72) and a full-stack developer who enjoys building responsive
-            web &amp; mobile applications end-to-end. I&apos;m currently an AI
-            Intern / AGI Researcher at iCog Labs, exploring the intersection of
-            software engineering and artificial general intelligence. I love
-            turning ideas into clean, intuitive products.
+            I'm a Computer Science graduate from Addis Ababa University and a full-stack developer who enjoys building responsive web and mobile applications from concept to deployment. I recently completed an AI Research Internship at iCog Labs, where I explored the intersection of software engineering and artificial general intelligence.
           </p>
 
           <div className="mt-8 grid gap-6 sm:grid-cols-3">
@@ -41,10 +36,6 @@ export default function About() {
         </div>
 
         <div className="flex flex-col gap-4">
-          <div className="rounded-2xl p-6 glass">
-            <p className="font-mono text-3xl font-bold text-accent">3.72</p>
-            <p className="mt-1 text-sm text-muted">GPA · CS @ AAU</p>
-          </div>
           <div className="rounded-2xl p-6 glass">
             <p className="font-mono text-3xl font-bold text-accent-2">10+</p>
             <p className="mt-1 text-sm text-muted">Technologies &amp; tools</p>

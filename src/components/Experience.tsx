@@ -30,7 +30,7 @@ const items: Item[] = [
   {
     role: "B.Sc. Computer Science",
     org: "Addis Ababa University",
-    period: "2023 – Present",
+    period: "2023 – 2026",
     points: [
       "GPA 3.72 / 4.0.",
       "Coursework: Data Structures & Algorithms, OOP (Java), Databases, Computer Architecture, Software Engineering, Web Development, Operating Systems, Networking & System Administration.",

@@ -58,8 +58,8 @@ export default function Hero() {
           className="mx-auto mt-6 max-w-xl text-muted md:mx-0"
         >
           Full-stack developer and AI &amp; AGI researcher, building responsive
-          web &amp; mobile apps and exploring intelligent systems. Currently a CS
-          student at Addis Ababa University and AI Intern at iCog Labs.
+          web &amp; mobile apps and exploring intelligent systems. A Computer Science
+          Graduate from Addis Ababa University and AI Intern at iCog Labs.
         </motion.p>
 
         <motion.div
