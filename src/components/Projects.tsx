@@ -22,7 +22,7 @@ const projects: Project[] = [
   {
     name: "Medhanet-AI",
     description:
-      "Pharmacy platform that helps patients find medicine that is actually in stock nearby. Pharmacy portal with inventory CRUD, prescription requests, reservations and analytics, plus geolocation-based availability search and admin verification of pharmacies.",
+      "Pharmacy portal that helps patients find medicine that is actually in stock nearby: inventory tracking, OCR-scanned prescriptions, and OTP-verified medication pickup, plus reservations, analytics and admin verification of pharmacies.",
     tech: ["React", "TypeScript", "Node.js", "Express", "Prisma", "MySQL"],
     github: "https://github.com/Tsion-Teklay/medhanet-ai",
   },
