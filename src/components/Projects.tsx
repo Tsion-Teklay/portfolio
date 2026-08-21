@@ -12,6 +12,21 @@ type Project = {
 
 const projects: Project[] = [
   {
+    name: "ATS Lite",
+    description:
+      "Multi-tenant applicant tracking system for small teams: organizations post jobs, get a public career page, collect résumés, and move candidates through a Kanban pipeline. Strict per-org data isolation, JWT auth with role-based access, and MongoDB aggregation pipelines behind every dashboard metric — tested, Dockerised, and CI-checked.",
+    tech: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Docker"],
+    github: "https://github.com/Tsion-Teklay/ats-lite",
+    demo: "https://ats-lite-client.vercel.app",
+  },
+  {
+    name: "Medhanet-AI",
+    description:
+      "Pharmacy portal that helps patients find medicine that is actually in stock nearby: inventory tracking, OCR-scanned prescriptions, and OTP-verified medication pickup, plus reservations, analytics and admin verification of pharmacies.",
+    tech: ["React", "TypeScript", "Node.js", "Express", "Prisma", "MySQL"],
+    github: "https://github.com/Tsion-Teklay/medhanet-ai",
+  },
+  {
     name: "School Recommendation System",
     description:
       "AI-powered, full-stack web & mobile platform that helps parents discover schools matching their profile and preferences, powered by a personalized recommendation engine.",
@@ -21,16 +36,24 @@ const projects: Project[] = [
   {
     name: "Deepfake Detection System",
     description:
-      "CNN-based tool that classifies real vs. fake videos using frame and face analysis, with full data preprocessing, training, and evaluation pipelines.",
-    tech: ["Python", "CNN", "Computer Vision"],
+      "CNN-based tool that classifies real vs. fake videos using hybrid frame and face analysis, with full preprocessing, augmentation, fine-tuning and evaluation pipelines (accuracy, precision/recall, confusion matrix plots).",
+    tech: ["Python", "PyTorch", "CNN", "Computer Vision"],
     github: "https://github.com/Tsion-Teklay/deepfake-detection",
   },
   {
-    name: "MHRP — Health Campaign Platform",
+    name: "Architect Portfolio",
     description:
-      "Team project promoting rabies-prevention awareness and public-health practices. Led the frontend UI and built backend features like contact forms and content pages.",
-    tech: ["HTML", "CSS", "JavaScript", "PHP"],
-    github: "https://github.com/Tsion-Teklay/mhrp",
+      "Editorial one-page site for an architecture studio — selected works, services and recognition sections — built from mockup to deployment with a focus on typography, motion and responsive layout.",
+    tech: ["React", "Vite", "Tailwind CSS"],
+    github: "https://github.com/Tsion-Teklay/architect-portfolio",
+    demo: "https://architect-portfolio-gules.vercel.app",
+  },
+  {
+    name: "AI gRPC Inference Microservice",
+    description:
+      "Inference service exposing all four gRPC modes (unary sentiment, server-streamed generation, client-streamed summarization, bidirectional chat) across three backend containers behind an Nginx HTTP/2 load balancer.",
+    tech: ["Python", "gRPC", "Protobuf", "Docker Compose", "Nginx"],
+    github: "https://github.com/Tsion-Teklay/ai-grpc-inference",
   },
 ];
 
